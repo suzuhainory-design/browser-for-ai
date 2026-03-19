@@ -1,0 +1,22 @@
+{
+  "name": "@mimo/browser-shell",
+  "version": "0.1.0",
+  "main": "dist/electron.main.js",
+  "scripts": {
+    "dev": "tsc && electron .",
+    "build": "tsc",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^33.0.0",
+    "@mimo/cdp-client": "*",
+    "@mimo/shared": "*",
+    "ws": "^8.16.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/ws": "^8.5.10",
+    "@types/uuid": "^9.0.7"
+  }
+}

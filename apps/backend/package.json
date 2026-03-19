@@ -1,0 +1,26 @@
+{
+  "name": "@mimo/backend",
+  "version": "0.1.0",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "fastify": "^4.26.0",
+    "@fastify/websocket": "^10.0.0",
+    "@fastify/cors": "^9.0.1",
+    "better-sqlite3": "^11.0.0",
+    "uuid": "^9.0.0",
+    "@mimo/shared": "*",
+    "@mimo/cdp-client": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "tsx": "^4.7.0",
+    "@types/better-sqlite3": "^7.6.8",
+    "@types/uuid": "^9.0.7",
+    "@types/node": "^20.11.0"
+  }
+}

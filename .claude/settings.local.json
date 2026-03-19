@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Skill(update-config)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(node dist/server.js)",
+      "Bash(npm rebuild:*)",
+      "Bash(curl:*)",
+      "Bash(npx vite:*)",
+      "Bash(start:*)",
+      "WebFetch(domain:github.com)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
